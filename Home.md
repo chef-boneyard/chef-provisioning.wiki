@@ -1,0 +1,1 @@
+# \m/ Metal! (aka provisioning with Chef)
