@@ -1,1 +1,2 @@
-Test
+* [Home](Home)
+* [Configuration](Configuration)
