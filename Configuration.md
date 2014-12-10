@@ -134,7 +134,7 @@ Machine options can be specified in Chef configuration or in recipes.  For examp
 - In recipes with with_machine_options:
 ```ruby
 with_driver 'vagrant'
-with_machine_options :vagrant_options => { 'vm.box' => 'precise64' }
+with_machine_options :vagrant_options => { 'vm.box' => 'ubuntu14' }, :convergence_options => { :chef_version => '11.16.4' }
 machine 'web' do
   recipe 'apache'
 end
