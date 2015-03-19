@@ -17,26 +17,30 @@ The finite state machine for [machine actions](https://docs.chef.io/provisioning
 
 ```:stop``` power off? How do I get it back on again?
 
+## machine driver functions
+
 When writing a machine driver, you'll need to implement:
 
-```allocate_machine()```
+```allocate_machine()``` should update and return a machine_spec with the reciept
 
-```ready_machine()```
+```ready_machine()``` should look at the machine_spec reciept, and wait for the ssh connection, then return a ```Chef::Provisioning::Machine```
 
-```connect_to_machine()```
+```connect_to_machine()``` ???
 
-```start_machine()```
+```start_machine()``` ?? power on hardware via ipmi if not already on
 
-```stop_machine()```
+```stop_machine()``` ?? power off hardware via ipmi
 
-```destroy_machine()```
+```destroy_machine()``` remove active model?
 
-```transport_for()```
+```transport_for()``` not sure what this should return
 
+
+## machine_driver finite state machine vars
 These functions coordinate using the following parameters:
 
-```action_handler```
+```action_handler``` need to find classes for these
 
-```machine_spec```
+```machine_spec``` ?
 
-```machine_options```
+```machine_options``` ?
