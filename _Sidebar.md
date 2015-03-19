@@ -4,5 +4,6 @@
   * [AWS](AWS Driver)
   * [Azure](Azure Driver)
   * [Docker](Docker Driver)
+  * [Hanlon](Hanlon Driver)
   * [Fog](Fog Driver)
   * [Vagrant](Vagrant Driver)
