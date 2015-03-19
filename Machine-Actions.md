@@ -17,4 +17,26 @@ The finite state machine for [machine actions](https://docs.chef.io/provisioning
 
 ```:stop``` power off? How do I get it back on again?
 
-When writing a driver, you will store the machine state in various areas:
+When writing a machine driver, you'll need to implement:
+
+```allocate_machine()```
+
+```ready_machine()```
+
+```connect_to_machine()```
+
+```start_machine()```
+
+```stop_machine()```
+
+```destroy_machine()```
+
+```transport_for()```
+
+These functions coordinate using the following parameters:
+
+```action_handler```
+
+```machine_spec```
+
+```machine_options```
