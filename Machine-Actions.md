@@ -1,7 +1,7 @@
 The finite state machine for [machine actions](https://docs.chef.io/provisioning.html#id62):
 
 
-# main steps
+## main steps
 
 ```:allocate``` go get a receipt that says someone will give you some ssh
 
@@ -11,7 +11,7 @@ The finite state machine for [machine actions](https://docs.chef.io/provisioning
 
 ```:converge_only``` run chef-client, but only if ```:ready```
 
-# misc
+## misc
 
 ```:converge``` default and alias for doing all of the above in order
 
