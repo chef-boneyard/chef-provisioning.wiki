@@ -13,7 +13,7 @@ Documentation lives in a few places, depending on what you're looking for.
 
 - The [official Chef docs](https://docs.chef.io/provisioning.html) are the reference for the top-level generic resources, like `machine` and `machine_batch`.
 
-- The main `chef-provisioning` README is the place to start, for getting up and running as a user or developer. 
+- The main [`chef-provisioning` README](https://github.com/chef/chef-provisioning-aws/blob/master/README.md) is the place to start, for getting up and running as a user or developer. 
 
 - The second place to look, though the amount of information varies somewhat, is the README for your chosen driver, linked below.
 
